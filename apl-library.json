@@ -1,0 +1,20 @@
+{
+  "name": "soco",
+  "package": "soco",
+  "version": "1.0.0",
+  "title": "مكتبة soco — مكتبة soco للغة APL للغة APL",
+  "description": "مكتبة soco للغة APL. كلمات عربية للغة APL تلف حزمة soco.",
+  "entry": "soco_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "soco"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "soco"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-soco"
+}
