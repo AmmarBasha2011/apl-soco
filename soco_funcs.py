@@ -397,7 +397,7 @@ SOCO_FUNCS = {
     "سوكو_يكسيبتيونس_سو_كو_نوت_فيسيبل_استثناء": "soco.exceptions.SoCoNotVisibleException",
     "سوكو_يكسيبتيونس_فافوريتيس_الريدي_اديد_خطأ": "soco.exceptions.FavoritesAlreadyAddedError",
     "سوكو_يكسيبتيونس_فافوريتيس_فول_خطأ": "soco.exceptions.FavoritesFullError",
-    "سوكو_يكسيبتيونس_كانوت_إنشاء_DIDL_ميتاداتا": "soco.exceptions.CannotCreateDIDLMetadata",
+    "سوكو_يكسيبتيونس_كانوت_إنشاء_DIDL_ميتاداتا": "soco.exceptions.DIDLMetadataError",
     "سوكو_يكسيبتيونس_موسيك_سيرفيك_استثناء": "soco.exceptions.MusicServiceException",
     "سوكو_يكسيبتيونس_موسيك_سيرفيك_اوث_استثناء": "soco.exceptions.MusicServiceAuthException",
     "سوكو_يكسيبتيونس_نوت_سوبورتيد_استثناء": "soco.exceptions.NotSupportedException",
