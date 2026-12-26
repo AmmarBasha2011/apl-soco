@@ -3,7 +3,8 @@
 مكتبة soco للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية soco، وتُرجم كل اسم إلى مسار
-Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
+Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة. استثناء واحد: الاسم القديم لاستثناء DIDL
+مربوط بتعبير محمي عشان يشتغل على نسخ soco اللي فيها الكلاس القديم واللي شالته.
 """
 
 import re
@@ -397,7 +398,9 @@ SOCO_FUNCS = {
     "سوكو_يكسيبتيونس_سو_كو_نوت_فيسيبل_استثناء": "soco.exceptions.SoCoNotVisibleException",
     "سوكو_يكسيبتيونس_فافوريتيس_الريدي_اديد_خطأ": "soco.exceptions.FavoritesAlreadyAddedError",
     "سوكو_يكسيبتيونس_فافوريتيس_فول_خطأ": "soco.exceptions.FavoritesFullError",
-    "سوكو_يكسيبتيونس_كانوت_إنشاء_DIDL_ميتاداتا": "soco.exceptions.CannotCreateDIDLMetadata",
+    # الاسم القديم: SoCo شالت الكلاس ده من 0.11. بنربطه بالاسم الجديد لو موجود، وبالقديم لو
+    # النسخة المتسطبة لسه فيها الكلاس، عشان يشتغل على النسختين.
+    "سوكو_يكسيبتيونس_كانوت_إنشاء_DIDL_ميتاداتا": '(soco.exceptions.DIDLMetadataError if hasattr(soco.exceptions, "DIDLMetadataError") else soco.exceptions.CannotCreateDIDLMetadata)',
     "سوكو_يكسيبتيونس_موسيك_سيرفيك_استثناء": "soco.exceptions.MusicServiceException",
     "سوكو_يكسيبتيونس_موسيك_سيرفيك_اوث_استثناء": "soco.exceptions.MusicServiceAuthException",
     "سوكو_يكسيبتيونس_نوت_سوبورتيد_استثناء": "soco.exceptions.NotSupportedException",

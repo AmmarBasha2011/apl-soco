@@ -416,7 +416,7 @@ pip install soco
 | `سوكو_يكسيبتيونس_سو_كو_نوت_فيسيبل_استثناء` | `soco.exceptions.SoCoNotVisibleException` | دالة |
 | `سوكو_يكسيبتيونس_فافوريتيس_الريدي_اديد_خطأ` | `soco.exceptions.FavoritesAlreadyAddedError` | دالة |
 | `سوكو_يكسيبتيونس_فافوريتيس_فول_خطأ` | `soco.exceptions.FavoritesFullError` | دالة |
-| `سوكو_يكسيبتيونس_كانوت_إنشاء_DIDL_ميتاداتا` | `soco.exceptions.CannotCreateDIDLMetadata` | دالة |
+| `سوكو_يكسيبتيونس_كانوت_إنشاء_DIDL_ميتاداتا` | `soco.exceptions.DIDLMetadataError` (أو الكلاس القديم على نسخة أقدم من 0.11) | دالة |
 | `سوكو_يكسيبتيونس_موسيك_سيرفيك_استثناء` | `soco.exceptions.MusicServiceException` | دالة |
 | `سوكو_يكسيبتيونس_موسيك_سيرفيك_اوث_استثناء` | `soco.exceptions.MusicServiceAuthException` | دالة |
 | `سوكو_يكسيبتيونس_نوت_سوبورتيد_استثناء` | `soco.exceptions.NotSupportedException` | دالة |
@@ -447,3 +447,11 @@ pip install soco
 | `سوكو_كور_RADIO_ستاتيونس` | `soco.core.RADIO_STATIONS` | ثابت |
 | `سوكو_كور_SONOS_فافوريتيس` | `soco.core.SONOS_FAVORITES` | ثابت |
 | `سوكو_يفينتس_أساس_ريداكتيد_VALUE` | `soco.events_base.REDACTED_VALUE` | ثابت |
+
+## الاسم القديم لاستثناء DIDL
+
+`soco.exceptions.CannotCreateDIDLMetadata` اتشال من SoCo 0.11 وحلّ محله `DIDLMetadataError`،
+وهيتشال خالص في الإصدار الجاي. الكلمة العربية القديمة `سوكو_يكسيبتيونس_كانوت_إنشاء_DIDL_ميتاداتا`
+لسه موجودة، لكن مربوط بشكل محمي: بتستخدم `DIDLMetadataError` لو موجود في النسخة المتسطبة،
+وبترجع للكلاس القديم لو النسخة لسه فيها. كده نفس الكود يشتغل على النسختين من غير ما تغيّر حاجة.
+
