@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة soco للغة APL
 
 مكتبة soco للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `soco`.
